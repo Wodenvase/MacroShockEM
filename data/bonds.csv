@@ -1,0 +1,10 @@
+country,isin,coupon,years_to_maturity,yield_pct,face_value
+Ghana,GH0000001,0.12,2,0.20,100
+Ghana,GH0000002,0.10,5,0.22,100
+Ghana,GH0000003,0.09,10,0.24,100
+Zambia,ZM0000001,0.14,3,0.23,100
+Zambia,ZM0000002,0.12,7,0.25,100
+Zambia,ZM0000003,0.10,12,0.27,100
+Nigeria,NG0000001,0.11,2,0.17,100
+Nigeria,NG0000002,0.10,6,0.19,100
+Nigeria,NG0000003,0.09,11,0.21,100

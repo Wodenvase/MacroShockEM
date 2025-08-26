@@ -1,0 +1,29 @@
+[project]
+name = "macroshock-em"
+version = "0.1.0"
+description = "Sovereign Risk & Commodity Dependence Simulator with Streamlit"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "polars>=1.7.1",
+  "duckdb>=1.1.3",
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "plotly>=5.24",
+  "streamlit>=1.37",
+  "pydantic>=2.8",
+]
+
+[project.optional-dependencies]
+dev = [
+  "ipykernel",
+]
+
+[tool.uv]
+dev-dependencies = ["ipykernel"]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+

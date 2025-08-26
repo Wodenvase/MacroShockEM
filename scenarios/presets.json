@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Fed Hike + Oil Crash",
+    "usd_appreciation": 0.10,
+    "oil_price_change": -0.25,
+    "local_inflation_spike": 0.05
+  },
+  {
+    "name": "Currency Peg Break + Inflation Spike",
+    "usd_appreciation": 0.20,
+    "oil_price_change": -0.05,
+    "local_inflation_spike": 0.10
+  },
+  {
+    "name": "Commodity Boom + FX Stability",
+    "usd_appreciation": 0.00,
+    "oil_price_change": 0.20,
+    "local_inflation_spike": -0.01
+  }
+]
